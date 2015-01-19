@@ -1,3 +1,3 @@
-# Syllabus
+# Downloadable Syllabus
 # Readings
 # Case Studies
