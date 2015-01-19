@@ -11,4 +11,4 @@ Alok Mody (MBA Candidate), Aaron Baum (BS)
 Research advisor: 
 JP Pollak (PhD)
 
-For questions, email Deborah (desertion@cs.cornell.edu) or Prem (ramkumarp@hss.edu).
+For questions regarding the course, email Deborah (desertion@cs.cornell.edu) or Prem (ramkumarp@hss.edu).
