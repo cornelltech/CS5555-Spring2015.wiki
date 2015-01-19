@@ -3,7 +3,7 @@ Welcome to the CS5555-Spring2015 wiki for Spring 2015's CS5555, a springboard fo
 Read the [press release](http://tech.cornell.edu/news/video-healthier-life-program-is-a-game-changer) on what Cornell Tech is doing about Health Tech, Data, and Systems.
 
 Instructors: Deborah Estrin (PhD), Dan Stein (MD, PhD)  
-TA: Prem Ramkumar (MD, MBA Candidate)  
+TA: Prem Ramkumar (MD/MBA Candidate)  
 Student Advisors: Alok Mody (MBA Candidate), Aaron Baum (BS)  
 Research advisor: JP Pollak (PhD)
 
