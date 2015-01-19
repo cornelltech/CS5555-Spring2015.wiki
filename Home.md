@@ -4,7 +4,7 @@ Read the [press release](http://tech.cornell.edu/news/video-healthier-life-progr
 
 Instructors: Deborah Estrin (PhD), Dan Stein (MD, PhD)  
 TA: Prem Ramkumar (MD/MBA Candidate)  
-Student Advisors: Alok Mody (MBA Candidate), Aaron Baum (BS)  
+Student Advisors: Alok Mody (MBA Candidate), Aaron Baum (PhD Candidate)  
 Research advisor: JP Pollak (PhD)
 
 We will post here the class agenda, weekly readings, and instructions for labs and projects.
