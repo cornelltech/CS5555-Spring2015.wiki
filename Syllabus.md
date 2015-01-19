@@ -5,11 +5,13 @@ Labs (3, each 15%) - 45%
 Project (Group) - 30%  
 
 Session 1 (1/26): Overview/Context [Healthcare delivery system: components/map]
-Session 1 (1/26): Overview/Context [Healthcare delivery system: components/map]
-Session 1 (1/26): Overview/Context [Healthcare delivery system: components/map]
-Session 1 (1/26): Overview/Context [Healthcare delivery system: components/map]
-Session 1 (1/26): Overview/Context [Healthcare delivery system: components/map]
-Session 1 (1/26): Overview/Context [Healthcare delivery system: components/map]
-Session 1 (1/26): Overview/Context [Healthcare delivery system: components/map]
-Session 1 (1/26): Overview/Context [Healthcare delivery system: components/map]
-Session 1 (1/26): Overview/Context [Healthcare delivery system: components/map]
+Session 2/3 (2/2, 2/9): Clinical Workflow [EHRs, E-prescribing, Lab Diagnostics, Patient Portal]
+Session 4 (2/16): Public Health [Emergency Response and Public Health Systems]
+Session 5 (2/23): Insurance/Billing and Working Session [Payers, Claims Processes, Workflows]
+Session 6/7 (3/2): Surgical/ICU/Simulation & Medical Devices [Robotics, Continuous Monitoring, Training/Sims]
+Session 8/9 (3/9): Pharma & Imaging [RCTs, Patient Adherence, Engagement/Adverse Effects & MRI/CT/US]
+Session 10 (3/16): Consumer [Wearables, Remote Monitoring, Social]
+Session 11 (3/23): Clinical [HIPAA, Semantics]
+Session 12 (4/6): Payer generated [Claims Data]
+Session 13 (4/13): Patient generated [Remote monitoring, Social]
+Session 14 (4/20): Public Health Part 2 (Syndromic/Pharm surveillance)
