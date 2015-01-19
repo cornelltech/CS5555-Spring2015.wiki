@@ -2,3 +2,4 @@
 Please download [here](http://www.mediafire.com/view/8ak1pmpa8s32yrp/CS5555SyllabusforPublicSharing.pdf)
 # Readings
 # Case Studies
+* Geisinger Health - [(1)](http://www.healthitoutcomes.com/doc/chime-geisinger-shows-that-better-care-costs-less-0001?sthash.9DZetDOc.C3hufbIv.mjjo) [(2)](http://www.nytimes.com/2007/05/17/business/17quality.html?pagewanted=all&_r=0)
