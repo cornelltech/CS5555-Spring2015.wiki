@@ -2,11 +2,14 @@ This is the Course Wiki for Spring 2015's CS5555, a springboard for Cornell Tech
 
 Read the [press release](http://tech.cornell.edu/news/video-healthier-life-program-is-a-game-changer) on what Cornell Tech is doing about Health Tech, Data, and Systems.
 
-Refer to the Startup Projects wiki for the schedule of meetings, information on grading and project milestones, and supplemental materials.
-
-
 Instructors: 
+
 Deborah Estrin (PhD), Dan Stein (MD, PhD) 
+
 TA: Prem Ramkumar (MD, MBA Candidate)
+
 Student Advisors: Alok Mody (MBA Candidate), Aaron Baum (BS)
+
 Research advisor: JP Pollak (PhD)
+
+For questions, email Deborah (desertion@cs.cornell.edu) or Prem (ramkumarp@hss.edu).
