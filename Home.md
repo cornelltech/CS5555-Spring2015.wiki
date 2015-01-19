@@ -7,4 +7,11 @@ TA: Prem Ramkumar (MD, MBA Candidate)
 Student Advisors: Alok Mody (MBA Candidate), Aaron Baum (BS)  
 Research advisor: JP Pollak (PhD)
 
+We will post here the class agenda, weekly readings, and instructions for labs and projects.
+We will be using AWS to host your development work.  
+
+The course begins on Monday Jan 26 at 2:30 PM. Stay tuned for more complete information then.  
+
+- Deborah Estrin, Dan Stein
+
 For questions regarding the course, email Deborah (desertion@cs.cornell.edu) or Prem (ramkumarp@hss.edu).
