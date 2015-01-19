@@ -14,4 +14,9 @@ Session 10 (3/16): Consumer [Wearables, Remote Monitoring, Social]
 Session 11 (3/23): Clinical [HIPAA, Semantics]  
 Session 12 (4/6): Payer generated [Claims Data]  
 Session 13 (4/13): Patient generated [Remote monitoring, Social]  
-Session 14 (4/20): Public Health Part 2 (Syndromic/Pharm surveillance)  
+Session 14/15 (4/20): Public Health Part 2 & Genomics [Syndromic/Pharm surveillance & Personal Genomics/Computation]    
+Session 16 (4/27): Security [Health data security]  
+Session 17 (5/4): Student Presentations & Course Wrap-up  
+  
+
+
