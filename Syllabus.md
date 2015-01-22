@@ -4,7 +4,9 @@ Case Study Prep and Presentation (Individual) - 15%
 Labs (3, each 15%) - 45%  
 Project (Group) - 30%  
 
-High level Schedule below. For detailed schedule, readings, and speakers see http://**Link to google doc
+High level Schedule below. 
+For detailed schedule, readings, and speakers see http://**Link to google doc
+
 Session 1 (1/26): Overview/Context [Healthcare delivery system: components/map]  
 Session 2/3 (2/2, 2/9): Clinical Workflow [EHRs, E-prescribing, Lab Diagnostics, Patient Portal]  
 Session 4 (2/16): Public Health [Emergency Response and Public Health Systems]  
