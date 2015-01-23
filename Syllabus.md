@@ -5,7 +5,7 @@ Labs (3, each 15%) - 45%
 Project (Group) - 30%  
 
 High level Schedule below. 
-For detailed schedule, readings, and speakers see http://**Link to google doc
+For detailed schedule, readings, and speakers see https://docs.google.com/document/d/1jVqP8S8yDqXWfo88jL_92WPX6a6ZJIJ8Ohwr6O2bDts/edit?usp=sharing
 
 Session 1 (1/26): Overview/Context [Healthcare delivery system: components/map]  
 Session 2/3 (2/2, 2/9): Clinical Workflow [EHRs, E-prescribing, Lab Diagnostics, Patient Portal]  
@@ -21,5 +21,4 @@ Session 14/15 (4/20): Public Health Part 2 & Genomics [Syndromic/Pharm surveilla
 Session 16 (4/27): Security [Health data security]  
 Session 17 (5/4): Student Presentations & Course Wrap-up  
   
-
 
