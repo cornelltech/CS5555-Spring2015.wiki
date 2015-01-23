@@ -1,7 +1,16 @@
 Case Studies (individual): each student signs up for a ~5 minute presentation for each session relevant to the Session Topic listed below and in the Syllabus
-* Session 3 (2/9): Public Health/Emergency Response Systems - [SIGNUP]
-* Session 4 (2/23): Insurance/Billing - [SIGNUP]
-* Session 5 (3/2): Surgery/ICU/Medical Devices - [SIGNUP]
+* Session 1 (1/26): Overview/Context - [TA: Prem Ramkumar]
+* Session 2/3 (2/2): Clinical Workflow - [Student Advisor: Alok Mody]
+* Session 4 (2/9): Public Health/Emergency Response Systems - [SIGNUP]
+* Session 5 (2/23): Insurance/Billing - [SIGNUP]
+* Session 6/7 (3/2): Inpatient Technologies/Medical Devices - [SIGNUP]
+* Session 8/9 (3/9): Pharma/Imaging - [SIGNUP]
+* Session 10 (3/16): Patient-Generated Data - [SIGNUP]
+* Session 11 (3/23): Health Information Exchange - [SIGNUP]
+* Session 12 (4/6): Topic TBD - [SIGNUP]
+* Session 13 (4/13): Consumer Health Tech/Behavior - [SIGNUP]
+* Session 14/15 (4/20): Genomics - [SIGNUP]
+* Session 16 (4/27): Security - [SIGNUP]
 
 Labs
 * LAB 1: (assigned 1/26, due 2/9). Install http://openmrs.org/download/. More details to follow on Open EHR assignment.
@@ -12,7 +21,5 @@ Group Project
 * Timeline: Project area brainstorming by 3/2. Project plan due 3/16. Final webpages for project due 5/4.
 * Suggested phases: Group brainstorming/formation, Iterative Pitch ideas and refine with instructors/TAs,
 2-page Proposal submitted with work plan, Weekly check in in pre-class clinic (2:30-3), Class presentation, Final material submission
-
 * Topic ideas: Social media based syndromic survey using twitter, QS Suite, NLP for QS clinician or patient, Claims/HCCI data analysis
-
 
