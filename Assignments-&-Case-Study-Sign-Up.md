@@ -13,6 +13,6 @@ Group Project
 * Suggested phases: Group brainstorming/formation, Iterative Pitch ideas and refine with instructors/TAs,
 2-page Proposal submitted with work plan, Weekly check in in pre-class clinic (2:30-3), Class presentation, Final material submission
 
-* Topic ideas: Social media based syndromic surv using twitter, QS Suite, NLP for QS clinician or patient, Claims/HCCI data analysis
+* Topic ideas: Social media based syndromic survey using twitter, QS Suite, NLP for QS clinician or patient, Claims/HCCI data analysis
 
 
