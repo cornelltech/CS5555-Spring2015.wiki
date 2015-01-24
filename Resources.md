@@ -1,8 +1,10 @@
 # Textbook
 Required textbook - Hacking Healthcare: A Guide to Standards, Workflows, and Meaningful Use by Trotter & Uhlman 
+
 Amazon Prime: http://www.amazon.com/Hacking-Healthcare-Standards-Workflows-Meaningful/dp/1449305024
 
 Recommended Textbook - Contemporary Health Informatics by Braunstein
+
 Amazon Prime: http://www.amazon.com/Contemporary-Health-Informatics-Mark-Braunstein/dp/1584260319/ref=sr_1_1?s=books&ie=UTF8&qid=1422070018&sr=1-1&keywords=Contemporary+Health+Informatics+braunstein 
 
 # Downloadable Syllabus
